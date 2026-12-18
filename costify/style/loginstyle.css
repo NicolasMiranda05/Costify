@@ -24,15 +24,22 @@ main {
     flex-direction: column;
     align-items: center;
     flex: 1;
+    height: 100vh;
     overflow: hidden;
 
-    background-image: linear-gradient(
-        rgba(18, 59, 93, 0.7),
-        rgba(18, 59, 93, 0.7)
-    ), url("/assets/sector.jpg");
+    background-image: url("/assets/sector.jpg");
     background-size: cover;
     background-repeat: no-repeat;
 
+}
+
+.divition_dinamic::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(18, 59, 93, 0.7);
+    z-index: 1;
+    pointer-events: none;
 }
 
 .divition_dinamic::after{
@@ -42,6 +49,7 @@ main {
     right: 0px;
     width: 10px;
     height: 100vh;
+    z-index: 3;
     background: linear-gradient(
         to right,
         rgba(18, 59, 93, 0.7),
@@ -49,9 +57,10 @@ main {
     ); 
 }
 
-.divition_dinamic > div {
+.divition_dinamic > div:not(.carrusel_track) {
     position: relative;
     height: 100vh;
+    z-index: 2;
 }
 
 .divition_dinamic h1{
@@ -83,6 +92,19 @@ main {
 .divition_dinamic img{
     width: 100%;
     height: 100vh;
+    object-fit: cover;
+    flex: 0 0 100%;
+}
+
+.carrusel_track{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    transition: transform 0.8s ease-in-out;
 }
 
 
@@ -112,7 +134,7 @@ main {
 
 .login_card{
     background-color: #ffffff;
-    padding: 0 54px;
+    padding: 12px 54px 22px;
     border-radius: 14px;
     box-shadow: 0 8px 25px rgba(242, 140, 40, 0.10);
 }
@@ -210,12 +232,30 @@ main {
     color: #123B5D;
 }
 
+.divition_footer a:hover{
+    color: #f28c28;
+}
+
 .oculto {
     display: none !important;
 }
 
 .login_form {
     display: block;
+}
+
+.mensaje_error {
+    color: #dc3545;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.error {
+    color: #dc3545;
+}
+
+.exito{
+    color: #198754;
 }
 
 @media (max-width: 650px) {

@@ -1,0 +1,131 @@
+/* general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #E8EDF1;
+    color: #123B5D;
+    min-height: 100vh;
+}
+
+.create_project{
+    width: 90%;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(18, 59, 93, 0.08);
+}
+
+.form_header{
+    margin-bottom: 30px;
+}
+
+.form_header h1{
+    color: #123B5D;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+
+}
+
+.form_header p{
+    color: #718096;
+    font-size: 14px;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.form_group label{
+    font-size: 14px;
+    font-weight: 600;
+    color: #123B5D;
+}
+
+.form_group textarea{
+    padding: 13px 15px;
+    text-align: left;
+    line-height: normal;
+
+}
+
+.form_group input,
+.form_group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D5DDE5;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #123B5D;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form_group input:focus,
+.form_group textarea:focus{
+    border-color: #F28C28;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+.form_group label i{
+    color: #F28C28;
+    margin-right: 5px;
+}
+
+.form_actions{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.btn_cancel{
+    padding: 13px 22px;
+    background-color: #E8EDF1;
+    color: #123B5D;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn_cancel:hover{
+    background-color: #D5DDE5;
+    transform: translateY(-2px);
+}
+
+.form_actions button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #F28C28;
+    color: #ffffff;
+    padding: 13px 22px; 
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form_actions button:hover{
+    background-color: #D97718;
+    transform: translateY(-2px);
+}

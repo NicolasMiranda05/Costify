@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login | Costify</title>
-    <link rel="stylesheet" href="../style/loginstyle.css">
+    <link rel="stylesheet" href="style/loginstyle.css">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,15 +18,21 @@
         <!--SECCION DE IMAGENES-->
 
         <section class="divition_dinamic" id="carrusel">
+
+            <div class="carrusel_track">
+                
+            </div>            
+
             <div>
                 <h1>Te ayudamos a contruir tu proyecto</h1>
                 <p>Gestiona tus costos, optimizalos y organizalos</p>
             </div>
+
         </section>
 
         <section class="divition_login">
 
-            <img src="/assets/Cositfy_logo_original.png" alt="Costify">
+            <img src="assets/Cositfy_logo_original.png" alt="Costify">
 
             <div class="login_card">
                 <div class="divition_header">
@@ -36,7 +42,7 @@
 
             
 
-            <form class="login_form">
+            <form class="login_form" method="post" action="iniciar_sesion.php">
 
                 <div class="divition_container">
                     <label for="correo_login">Correo electrónico</label>
@@ -54,12 +60,12 @@
 
             </form>
 
-            <form class="register_form oculto">
+            <form class="register_form oculto" method="post" action="registrar.php">
                 
                 <div class="divition_container">
 
                     <div class="campo">
-                        <label for="nombre_registro">Nombre completo</label>
+                        <label for="nombre_registro" >Nombre completo</label>
                         <input type="text" id="nombre_registro" name="nombre" required>
                     </div>
                     
@@ -88,6 +94,8 @@
                         <label for="confirmar_contrasena_registro">Confirmar contraseña</label>
                         <input type="password" id="confirmar_contrasena_registro" name="confirmar_contrasena" required>
                     </div>
+
+                    <p class="mensaje_error"></p>
                    
                     
                     
@@ -121,7 +129,7 @@
     </main>
 
     <script src="main/login.js"></script>
-    <script src="/main/carrusel.js"></script>
+    <script src="main/carrusel.js"></script>
 
 </body>
 </html>

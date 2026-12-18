@@ -40,17 +40,26 @@ const comprobarConfirmar = document.getElementById("confirmar_contrasena_registr
 
 // variable que determina si son iguales o no
 
-const contrasenasCoinciden = comprobarContrasena.value === comprobarConfirmar.value;
+formularioRegistro.addEventListener("submit", function(event){
 
 
-
-formularioRegistro.addEventListener("sumbit", function(event){
-
-    event.preventDefault();
+    const contrasenasCoinciden = comprobarContrasena.value === comprobarConfirmar.value;
+    const mensajeError = document.querySelector(".mensaje_error");
 
     if (contrasenasCoinciden) {
-    addEventListener()
+        
+        mensajeError.classList.remove("error");
+        mensajeError.classList.add("exito");
+
+        mensajeError.textContent = "Contraseñas verificadas correctamente";
+
     } else {
+
+        mensajeError.classList.add("error");
+
+        mensajeError.textContent = "Las contraseñas no coinciden, intentalo nuevamente";
+
+         event.preventDefault();
 
     }
 });

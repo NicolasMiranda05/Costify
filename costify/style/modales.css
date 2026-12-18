@@ -1,0 +1,171 @@
+.modal_overlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(18, 59, 93, 0.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+
+
+    opacity: 0;
+}
+
+.modal_overlay.activo {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal_overlay.activo .modal_container {
+    transform: translateY(0);
+}
+
+.modal_container{
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+
+    transform: translateY(15px);
+    transition:  transform 0.4s ease-in-out;
+}
+
+.modal_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 28px;
+}
+
+.modal_header h2{
+    color: #123B5D;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.modal_header p{
+    color: #718096;
+    font-size: 14px;
+}
+
+.btn_close {
+    background: none;
+    border: none;
+    color: #718096;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_close:hover{
+    color: #F28C28;
+    transform: rotate(90deg)
+}
+
+.modal_container .form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.modal_container .form_group label{
+    font-size: 14px;
+    font-weight: 600;
+    color: #123B5D;
+}
+
+.modal_container .form_group label i{
+    color: #F28C28;
+    margin-right: 5px;
+}
+
+.modal_container .form_group input,
+.modal_container .form_group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D5DDE5;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #123B5D;
+    outline: none;
+    transition: 0.3s;
+}
+
+.modal_container .form_group input:focus,
+.modal_container .form_group textarea:focus {
+    border-color: #F28C28;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+.modal_container .form_actions{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.modal_container .btn_cancel{
+    padding: 13px 22px;
+    background-color: #E8EDF1;
+    color: #123B5D;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal_container .btn_cancel:hover{
+    background-color: #D5DDE5;
+}
+
+.modal_container .form_actions button[type="submit"]{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F28C28;
+    gap: 9px;
+    padding: 12px 22px;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal_container .form_actions button[type="submit"]:hover {
+    background-color: #D97718;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+
+    .modal_container {
+        padding: 22px;
+    }
+
+    .modal_container .form_actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .modal_container .form_actions button {
+        width: 100%;
+    }
+
+}
